@@ -1,0 +1,4 @@
+interface:
+  display_name: "创新点调查"
+  short_description: "按可组合 skill 调查科研创新点，步骤由 when-to-use 触发"
+  default_prompt: "使用 investigate-research-innovation 对我提供的研究问题、模型或论文开展创新点调查。先执行 using-investigate-research-innovation，再按触发表调用对应步骤 skill。"

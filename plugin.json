@@ -1,0 +1,6 @@
+{
+  "name": "investigate-research-innovation",
+  "version": "2.0.0",
+  "description": "Composable skills for investigating research innovations, with per-step trigger rules",
+  "defaultEnabled": true
+}
